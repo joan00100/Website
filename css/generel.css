@@ -1,0 +1,79 @@
+@font-face {
+  font-family: serif1;
+  src: url(../fonts/NotoSerif_Condensed-ExtraLight.woff2);
+}
+
+@font-face {
+  font-family: serif2;
+  src: url(../fonts/NotoSerif_Condensed-Italic.woff2);
+}
+
+p {
+  font-family: serif1;
+}
+
+h1 {
+  font-family: serif2;
+}
+
+h2 {
+  font-family: serif2;
+}
+
+h3 {
+  font-family: serif2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+section {
+  margin-bottom: 3rem;
+  padding-left: 2rem;
+}
+
+header {
+  padding: 2rem;
+}
+
+main {
+  background-color: rgb(193, 227, 246);
+  color: #292121;
+}
+
+head {
+  color: rgb(193, 227, 246);
+}
+
+footer {
+  background-color: rgb(193, 227, 246);
+}
+
+.cta {
+  background-color: #292121;
+  color: rgb(193, 227, 246);
+  font-weight: 600;
+}
+
+header {
+  background-color: #292121;
+  color: rgb(193, 227, 246);
+}
+
+li {
+  text-align: center;
+  outline: 1px #292121;
+}
+
+body {
+  background-color: rgb(193, 227, 246);
+}
+
+a {
+  color: rgb(193, 227, 246);
+}
+
+a {
+  text-decoration: none;
+}
